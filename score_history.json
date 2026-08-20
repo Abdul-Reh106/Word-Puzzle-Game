@@ -1,0 +1,62 @@
+[
+    {
+        "word": "python",
+        "score": 0,
+        "result": "Lost",
+        "number of attempts": 6
+    },
+    {
+        "word": "elephant",
+        "score": 0,
+        "result": "Lost",
+        "number of attempts": 6
+    },
+    {
+        "word": "elephant",
+        "score": 100,
+        "result": "Won",
+        "number of attempts": 0
+    },
+    {
+        "word": "ocean",
+        "score": 100,
+        "result": "Won",
+        "number of attempts": 0
+    },
+    {
+        "word": "elephant",
+        "score": 85,
+        "result": "Won",
+        "number of attempts": 0
+    },
+    {
+        "word": "elephant",
+        "score": 80,
+        "result": "Won",
+        "number of attempts": 2
+    },
+    {
+        "word": "elephant",
+        "score": 0,
+        "result": "Lost",
+        "number of attempts": 6
+    },
+    {
+        "word": "python",
+        "score": 80,
+        "result": "Won",
+        "number of attempts": 0
+    },
+    {
+        "word": "java",
+        "score": 40,
+        "result": "Won",
+        "number of attempts": 1
+    },
+    {
+        "word": "elephant",
+        "score": 80,
+        "result": "Won",
+        "number of attempts": 1
+    }
+]

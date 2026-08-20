@@ -1,0 +1,32 @@
+[
+    {
+        "word": "python",
+        "hint": "A popular programming language",
+        "category": "Programming"
+    },
+    {
+        "word": "computer",
+        "hint": "A device used to process and store data",
+        "category": "Technology"
+    },
+    {
+        "word": "ocean",
+        "hint": "A very large body of salt water",
+        "category": "Nature"
+    },
+    {
+        "word": "elephant",
+        "hint": "The largest land animal",
+        "category": "Animals"
+    },
+    {
+        "word": "football",
+        "hint": "A popular sport played with a ball",
+        "category": "Sports"
+    },
+    {
+        "word": "java",
+        "hint": "a programming language",
+        "category": "language"
+    }
+]
